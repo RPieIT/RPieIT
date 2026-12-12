@@ -3,7 +3,7 @@
 <h2>👨‍💻 Information Technology Projects:</h2>
 
 - <b>osTicket (Help Desk Ticketing System)</b>
-  - [osTicket: Prerequisites & Installation](https://github.com/RPieIT/prereqs-install)
+  - [osTicket: Prerequisites & Installation](https://github.com/RPieIT/prereq-install)
   - [osTicket: Post-Installation Configuration](https://github.com/RPieIT/post-install-config)
   - [osTicket: Ticket Lifecycle Examples](https://github.com/RPieIT/ticket-lifecycle)
 - <b>Microsoft Azure</b>
