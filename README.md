@@ -9,7 +9,7 @@
 - <b>Microsoft Azure</b>
   - [Configuring On-premises Active Directory within Azure VMs](https://github.com/RPieIT/azure-ad-config)
   - [Network Security Groups (NSGs) & Inspecting Network Protocols](https://github.com/RPieIT/nsg-protocols)
-  - [Building Intuition for DNS](https://github.com/RPieIT/dns)
+  - [Building DNS Intuition](https://github.com/RPieIT/dns-intuition)
 - <b>Virtual Private Network (VPN)</b>
   - [Proton VPN Setup & Configuration](https://github.com/RPieIT/vpn-setup)
 
